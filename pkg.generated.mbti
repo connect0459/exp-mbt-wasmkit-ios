@@ -1,10 +1,10 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "connect0459/exp_mbt_wasmkit_ios_guest"
 
 // Values
-pub fn increment(Int) -> Int
+pub fn increment(Int32) -> Int32
 
-pub fn move_point(Int, Int, Int, Int) -> (Int, Int)
+pub fn move_point(Int32, Int32, Int32, Int32) -> (Int32, Int32)
 
 // Errors
 
